@@ -9,18 +9,47 @@ Official examples for integrating with the Ankon AI REST API and Model Context P
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/ALz0Zo45gKw"><strong>▶ Watch the Product Demo</strong></a>
+  <a href="https://youtu.be/ALz0Zo45gKw">
+    <strong>▶ Watch the Ankon AI Product Demo</strong>
+  </a>
 </p>
 
 ---
 
 ## What is Ankon AI?
 
-Ankon AI is an AI-powered whiteboard video platform that transforms prompts, scripts, documents, and ideas into engaging whiteboard videos in minutes.
+Ankon AI is an AI-powered whiteboard video platform that transforms prompts, scripts, documents, and ideas into engaging whiteboard videos.
 
-Whether you're building educational content, product explainers, tutorials, or AI-powered applications, Ankon AI automates the entire production pipeline—from script generation to narration, illustrations, captions, thumbnails, and chapters.
+Create educational videos, product explainers, tutorials, and marketing content with an automated AI video workflow — from script generation and narration to illustrations, captions, thumbnails, and chapters.
 
-Developers can integrate Ankon AI directly into their applications using our REST API or automate workflows with the Model Context Protocol (MCP).
+Developers can integrate Ankon AI into their applications using the REST API or automate AI workflows using the Model Context Protocol (MCP).
+
+---
+
+## MCP Tutorial: Connect Claude with Ankon AI
+
+Learn how to connect Claude Desktop, Claude.ai, and Claude Code with Ankon AI using MCP.
+
+This tutorial covers:
+
+- OAuth authentication with Claude
+- Connecting Claude without API keys
+- API key authentication with Claude Code
+- Generating whiteboard videos directly from Claude
+- Using Enhanced Mode for higher-quality videos
+- Accessing generated videos, thumbnails, captions, metadata, and chapters
+
+<p align="center">
+  <a href="https://youtu.be/NIRRfa36ZRM">
+    <img src="https://img.youtube.com/vi/NIRRfa36ZRM/maxresdefault.jpg" alt="Claude MCP Ankon AI Tutorial" width="900">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/NIRRfa36ZRM">
+    <strong>▶ Watch the Claude + Ankon AI MCP Tutorial</strong>
+  </a>
+</p>
 
 ---
 
@@ -33,8 +62,9 @@ Developers can integrate Ankon AI directly into their applications using our RES
 - 🌍 Multi-language support
 - 💬 Animated captions & subtitles
 - 🖼️ AI-generated illustrations
+- 🖼️ AI-generated thumbnails
 - 🔗 REST API
-- 🤖 MCP support
+- 🤖 Model Context Protocol (MCP) support
 - 🔐 OAuth authentication
 - ⚡ Fast, developer-friendly integration
 
@@ -71,7 +101,7 @@ More examples will be added over time.
 1. Create an API key from your Ankon AI dashboard.
 2. Read the API documentation.
 3. Choose an example from this repository.
-4. Build amazing whiteboard video experiences with Ankon AI.
+4. Build AI-powered video workflows with Ankon AI.
 
 ---
 
@@ -80,7 +110,7 @@ More examples will be added over time.
 - 🌐 Website: https://ankonai.com
 - 📚 Documentation: https://ankonai.com/docs
 - 🐦 X: https://x.com/Ankon_AI
-- ▶️ YouTube: https://youtu.be/ALz0Zo45gKw
+- ▶️ YouTube: https://youtube.com/@Ankon_AI
 
 ---
 
